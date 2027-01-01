@@ -1,0 +1,290 @@
+{
+  "generated_at": "2026-12-30T14:29:39",
+  "model_name": "TGSRTC Mithra Hybrid Multilingual NLP v1.0 (Char-3gram Cosine + Morphological Lexicon + Optional Gemini 2.5 Flash RAG)",
+  "total_cases": 64,
+  "intent_accuracy_pct": 100.0,
+  "entity_dest_accuracy_pct": 100.0,
+  "avg_latency_ms": 7.52,
+  "p50_latency_ms": 6.33,
+  "p95_latency_ms": 19.69,
+  "by_language": {
+    "en": {
+      "total": 32,
+      "correct": 32,
+      "accuracy_pct": 100.0
+    },
+    "te": {
+      "total": 24,
+      "correct": 24,
+      "accuracy_pct": 100.0
+    },
+    "tenglish": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    }
+  },
+  "by_scenario": {
+    "S1 Next Bus": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S2 Fare": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S3 Last Bus": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S4 Route": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S5 Live Track": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S6 Seats": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S7 Frequency": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    },
+    "S8 Support": {
+      "total": 8,
+      "correct": 8,
+      "accuracy_pct": 100.0
+    }
+  },
+  "confusion_matrix": {
+    "next_bus": {
+      "next_bus": 8
+    },
+    "fare_enquiry": {
+      "fare_enquiry": 8
+    },
+    "last_bus": {
+      "last_bus": 8
+    },
+    "route_finder": {
+      "route_finder": 8
+    },
+    "live_tracking": {
+      "live_tracking": 8
+    },
+    "seat_availability": {
+      "seat_availability": 8
+    },
+    "bus_frequency": {
+      "bus_frequency": 8
+    },
+    "customer_support": {
+      "customer_support": 8
+    }
+  },
+  "failures": [],
+  "sample_cases": [
+    {
+      "query": "When is the next bus to Warangal?",
+      "lang": "en",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 9.81,
+      "passed": true
+    },
+    {
+      "query": "వరంగల్ కి నెక్స్ట్ బస్ ఎప్పుడుంది?",
+      "lang": "te",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 6.45,
+      "passed": true
+    },
+    {
+      "query": "warangal ki next bus eppudu undi",
+      "lang": "tenglish",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 7.18,
+      "passed": true
+    },
+    {
+      "query": "What time is the upcoming bus leaving for Warangal?",
+      "lang": "en",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.905,
+      "latency_ms": 6.4,
+      "passed": true
+    },
+    {
+      "query": "హన్మకొండకు తదుపరి బస్సు ఎప్పుడు బయలుదేరుతుంది?",
+      "lang": "te",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 6.62,
+      "passed": true
+    },
+    {
+      "query": "Next bus timing to Warangal from MGBS",
+      "lang": "en",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 7.08,
+      "passed": true
+    },
+    {
+      "query": "Next bus to Nizamabad from JBS",
+      "lang": "en",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "NZB",
+      "predicted_dest": "NZB",
+      "confidence": 0.99,
+      "latency_ms": 6.37,
+      "passed": true
+    },
+    {
+      "query": "సిద్దిపేట కి నెక్స్ట్ బస్ ఎప్పుడుంది?",
+      "lang": "te",
+      "scenario": "S1 Next Bus",
+      "expected_intent": "next_bus",
+      "predicted_intent": "next_bus",
+      "expected_dest": "SDP",
+      "predicted_dest": "SDP",
+      "confidence": 0.99,
+      "latency_ms": 7.75,
+      "passed": true
+    },
+    {
+      "query": "What is the fare from Hyderabad to Nalgonda?",
+      "lang": "en",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 5.98,
+      "passed": true
+    },
+    {
+      "query": "హైదరాబాద్ నుంచి నల్గొండకు టికెట్ ధర ఎంత?",
+      "lang": "te",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 6.21,
+      "passed": true
+    },
+    {
+      "query": "hyderabad nundi nalgonda ticket dhara entha",
+      "lang": "tenglish",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 6.31,
+      "passed": true
+    },
+    {
+      "query": "How much is the Deluxe and Super Luxury ticket price to Nalgonda?",
+      "lang": "en",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 6.11,
+      "passed": true
+    },
+    {
+      "query": "నల్గొండకు బస్సు ఛార్జీ ఎంత?",
+      "lang": "te",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 6.55,
+      "passed": true
+    },
+    {
+      "query": "Warangal AC sleeper fare from Hyderabad",
+      "lang": "en",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "WGL",
+      "predicted_dest": "WGL",
+      "confidence": 0.99,
+      "latency_ms": 5.91,
+      "passed": true
+    },
+    {
+      "query": "హైదరాబాద్ నుండి మహబూబ్‌నగర్ టికెట్ రేటు ఎంత?",
+      "lang": "te",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "MBNR",
+      "predicted_dest": "MBNR",
+      "confidence": 0.99,
+      "latency_ms": 6.47,
+      "passed": true
+    },
+    {
+      "query": "nalgonda express ticket cost",
+      "lang": "en",
+      "scenario": "S2 Fare",
+      "expected_intent": "fare_enquiry",
+      "predicted_intent": "fare_enquiry",
+      "expected_dest": "NLG",
+      "predicted_dest": "NLG",
+      "confidence": 0.99,
+      "latency_ms": 5.94,
+      "passed": true
+    }
+  ]
+}
